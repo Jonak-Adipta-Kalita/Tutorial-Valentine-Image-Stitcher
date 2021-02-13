@@ -2,7 +2,7 @@ import glob
 import imagehash
 from PIL import Image
 
-my_img_url = './boys/bieber.jpg'
+my_img_url = './bieber.jpg'
 my_hash = imagehash.average_hash(Image.open(my_img_url))
 
 girls = glob.glob('./girls/*.jpg')
